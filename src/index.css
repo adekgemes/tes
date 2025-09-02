@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #facc15; /* Kuning */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #eab308; /* Kuning lebih gelap */
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Background gradient */
+body {
+  background: linear-gradient(135deg, #030712 0%, #111827 50%, #1f2937 100%);
+  min-height: 100vh;
+}
+
+/* Custom glow effect */
+.glow-text {
+  text-shadow: 0 0 10px #facc15, 0 0 20px #facc15, 0 0 30px #facc15;
+}
